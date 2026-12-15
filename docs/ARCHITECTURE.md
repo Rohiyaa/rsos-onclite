@@ -67,9 +67,9 @@ On Android 12, early `init` shell scripts (`u:r:init:s0`) cannot invoke `pm inst
 
 ## 4. Modular Repository Breakdown
 
-- **[`RSOS-onclite`](https://github.com/RohitSingh-04/RSOS-onclite):** Umbrella firmware repository containing partition dump/pack scripts, Edify installer metadata, permission whitelists, and release artifacts.
-- **[`Magisk-Installer`](https://github.com/RohitSingh-04/Magisk-Installer):** Privileged `com.rsos.bootstrap` receiver responsible for zero-touch Magisk APK provisioning after factory resets.
-- **[`RSOS-Updater`](https://github.com/RohitSingh-04/RSOS-Updater):** Client application for checking, downloading, and installing updates for RSOS apps and optional tools.
-- **[`SSH-Manager`](https://github.com/RohitSingh-04/SSH-Manager):** Root-powered OpenSSH (`sshd`) controller for one-tap SSH server toggling, key setup, port configuration, and log export.
-- **[`Browser`](https://github.com/RohitSingh-04/Browser):** Custom Android browser supporting two isolated instances for separated browsing sessions.
-- **[`FileExplorer`](https://github.com/RohitSingh-04/FileExplorer):** Modified open-source file manager deployed as a `/system` app with direct package installation capabilities.
+- **[`RSOS-onclite`](https://github.com/Rohiyaa/RSOS-onclite):** Umbrella firmware repository containing partition dump/pack scripts, Edify installer metadata, permission whitelists, and release artifacts.
+- **[`Magisk-Installer`](https://github.com/Rohiyaa/Magisk-Installer):** Privileged `com.rsos.bootstrap` receiver responsible for zero-touch Magisk APK provisioning after factory resets.
+- **[`RSOS-Updater`](https://github.com/Rohiyaa/RSOS-Updater):** Client application for checking, downloading, and installing updates for RSOS apps and optional tools.
+- **[`SSH-Manager`](https://github.com/Rohiyaa/SSH-Manager):** Root-powered OpenSSH (`sshd`) controller for one-tap SSH server toggling, key setup, port configuration, and log export.
+- **[`Browser`](https://github.com/Rohiyaa/Browser):** Custom Android browser supporting two isolated instances for separated browsing sessions.
+- **[`FileExplorer`](https://github.com/Rohiyaa/FileExplorer):** Modified open-source file manager deployed as a `/system` app with direct package installation capabilities.

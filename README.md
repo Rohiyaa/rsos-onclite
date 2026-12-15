@@ -17,11 +17,11 @@
 
 | Component | Repository | Role & Description |
 | :--- | :--- | :--- |
-| **Magisk Installer** | [RohitSingh-04/Magisk-Installer](https://github.com/RohitSingh-04/Magisk-Installer) | Privileged `/system/priv-app` `BroadcastReceiver` (`com.rsos.bootstrap`) that automatically upgrades Magisk's stub to the full offline APK after SetupWizard completes. |
-| **RSOS Updater** | [RohitSingh-04/RSOS-Updater](https://github.com/RohitSingh-04/RSOS-Updater) | Dedicated app updater client for delivering updates to RSOS Browser, File Explorer, Updater itself, and optional modules like SSH Manager. |
-| **SSH Manager** | [RohitSingh-04/SSH-Manager](https://github.com/RohitSingh-04/SSH-Manager) | Native Java root application (`com.rsos.sshmanager`) for one-tap OpenSSH (`sshd`) daemon management, SSH key setup, port configuration, and logs without CLI commands. |
-| **Dual-Instance Browser** | [RohitSingh-04/Browser](https://github.com/RohitSingh-04/Browser) | Privacy-focused custom browser featuring two isolated browser instances for separated sessions. |
-| **Root File Explorer** | [RohitSingh-04/FileExplorer](https://github.com/RohitSingh-04/FileExplorer) | Forked and modified open-source file manager deployed as a `/system` app with `REQUEST_INSTALL_PACKAGES` support for direct APK installation. |
+| **Magisk Installer** | [Rohiyaa/Magisk-Installer](https://github.com/Rohiyaa/Magisk-Installer) | Privileged `/system/priv-app` `BroadcastReceiver` (`com.rsos.bootstrap`) that automatically upgrades Magisk's stub to the full offline APK after SetupWizard completes. |
+| **RSOS Updater** | [Rohiyaa/RSOS-Updater](https://github.com/Rohiyaa/RSOS-Updater) | Dedicated app updater client for delivering updates to RSOS Browser, File Explorer, Updater itself, and optional modules like SSH Manager. |
+| **SSH Manager** | [Rohiyaa/SSH-Manager](https://github.com/Rohiyaa/SSH-Manager) | Native Java root application (`com.rsos.sshmanager`) for one-tap OpenSSH (`sshd`) daemon management, SSH key setup, port configuration, and logs without CLI commands. |
+| **Dual-Instance Browser** | [Rohiyaa/Browser](https://github.com/Rohiyaa/Browser) | Privacy-focused custom browser featuring two isolated browser instances for separated sessions. |
+| **Root File Explorer** | [Rohiyaa/FileExplorer](https://github.com/Rohiyaa/FileExplorer) | Forked and modified open-source file manager deployed as a `/system` app with `REQUEST_INSTALL_PACKAGES` support for direct APK installation. |
 
 ---
 
