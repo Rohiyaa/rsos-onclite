@@ -192,11 +192,11 @@ RSOS uses separate projects for functionality that can be updated independently 
 
 | Project | Role |
 |---|---|
-| [Magisk Installer](https://github.com/RohitSingh-04/Magisk-Installer) | Bootstrap-based Magisk provisioning |
-| [RSOS Updater](https://github.com/RohitSingh-04/RSOS-Updater) | Updates supported RSOS applications |
-| [SSH Manager](https://github.com/RohitSingh-04/SSH-Manager) | Root-aware OpenSSH service and configuration management |
-| [Browser](https://github.com/RohitSingh-04/Browser) | Dual-instance browser |
-| [FileExplorer](https://github.com/RohitSingh-04/FileExplorer) | Modified file manager |
+| [Magisk Installer](https://github.com/Rohiyaa/Magisk-Installer) | Bootstrap-based Magisk provisioning |
+| [RSOS Updater](https://github.com/Rohiyaa/RSOS-Updater) | Updates supported RSOS applications |
+| [SSH Manager](https://github.com/Rohiyaa/SSH-Manager) | Root-aware OpenSSH service and configuration management |
+| [Browser](https://github.com/Rohiyaa/Browser) | Dual-instance browser |
+| [FileExplorer](https://github.com/Rohiyaa/FileExplorer) | Modified file manager |
 
 These applications have independent development and release cycles. Their versions included in a firmware release should be recorded separately.
 
